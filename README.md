@@ -176,12 +176,9 @@ The network was verified through Cisco Packet Tracer simulations.
 
 ```
 Gaming-Enterprise-Network/
-│
-├── CCN Project Report.pdf
-├── CCN Presentation.pptx
 ├── Network Topology.pkt
 ├── README.md
-└── screenshots/
+
 ```
 
 ---
